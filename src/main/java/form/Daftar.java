@@ -178,7 +178,7 @@ public class Daftar extends javax.swing.JFrame {
     try {
         // Koneksi ke database
         Connection conn = DriverManager.getConnection(
-            "jdbc:mysql://localhost:3306/Booking_class", "root", "13rutu5h"
+            "jdbc:mysql://localhost:3306/Booking_class", "root", ""
         );
 
         // Query insert

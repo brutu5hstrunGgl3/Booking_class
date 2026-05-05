@@ -15,7 +15,7 @@ public class Koneksi {
         try {
             String url = "jdbc:mysql://localhost:3306/Booking_class";
             String user = "root";
-            String pass = "13rutu5h";
+            String pass = "";
 
             Connection conn = DriverManager.getConnection(url, user, pass);
             System.out.println("Koneksi berhasil");
